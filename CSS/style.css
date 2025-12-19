@@ -1,0 +1,267 @@
+/* === Variables de couleur === */
+:root {
+  --primary-color: #9759aa;
+  --secondary-color: #4caf50;
+  --text-color: #333;
+  --background-color: #f4f4f4;
+  --box-shadow-color: rgba(0, 0, 0, 0.1);
+}
+
+/* === Style général === */
+html, body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  overflow-x: hidden;
+}
+
+/* === En-tête === */
+header {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 30px;
+  text-align: left;
+  animation: slideDown 1s ease-out;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2em;
+}
+
+/* === Navigation === */
+nav {
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 0;
+  margin: 20px 0;
+  animation: fadeInUp 1s ease-out;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: var(--primary-color);
+  font-weight: bold;
+  font-size: 1.2em;
+  position: relative;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+nav ul li a::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background-color: var(--primary-color);
+  bottom: -5px;
+  left: 0;
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+  transform-origin: center;
+}
+
+nav ul li a:hover {
+  color: var(--secondary-color);
+  transform: scale(1.1);
+}
+
+nav ul li a:hover::after {
+  transform: scaleX(1);
+}
+
+/* === Sections principales === */
+main {
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 800px;
+  background-color: #fff;
+  box-shadow: 0 4px 10px var(--box-shadow-color);
+  border-radius: 10px;
+  animation: fadeIn 1s ease-out;
+}
+
+/* === Titres === */
+h1, h2 {
+  text-align: center;
+  color: var(--primary-color);
+}
+
+h2 {
+  font-size: 1.5em;
+  border-bottom: 2px solid var(--primary-color);
+  padding-bottom: 10px;
+}
+
+/* === Paragraphes et texte === */
+p {
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+strong {
+  color: #000;
+}
+
+em {
+  font-style: italic;
+  color: #333;
+}
+
+u {
+  text-decoration: underline;
+}
+
+/* === Sections spécifiques === */
+#identite, #formations, #experiences, #technologies {
+  padding: 20px;
+  margin-bottom: 20px;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px var(--box-shadow-color);
+}
+
+.formation, .experience, .technologie {
+  margin-bottom: 10px;
+  padding: 10px;
+  border-left: 5px solid var(--primary-color);
+  background-color: #fff;
+  border-radius: 10px;
+}
+
+/* === Images === */
+img, .img {
+  max-width: 100%;
+  height: 200px;
+  display: block;
+  width: 400px;
+  margin: 0 auto;
+}
+
+/* === Tableaux === */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 3px solid rgb(0, 81, 128);
+  background-color: #6fbbce;
+}
+
+thead, tfoot {
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.5));
+  color: white;
+  text-shadow: 1px 1px 1px black;
+}
+
+thead th, tfoot th, tfoot td {
+  border: 3px solid rgb(0, 81, 128);
+  padding: .5em;
+  letter-spacing: 2px;
+}
+
+tbody td {
+  text-align: center;
+  letter-spacing: 1px;
+  border: 2px solid rgb(51, 153, 136);
+  padding: .5em;
+}
+
+tbody tr:nth-child(odd) {
+  background-color: #5bc7b8;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #69e2d2;
+}
+
+caption {
+  font-family: "Rock Salt", cursive;
+  padding: 20px;
+  font-style: italic;
+  caption-side: bottom;
+  color: #ffffff;
+  text-align: right;
+  letter-spacing: 1px;
+}
+
+/* === Footer === */
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  background-color: #333;
+  color: white;
+}
+
+.footer-left, .footer-right {
+  flex: 1;
+  text-align: left;
+}
+
+.footer-center {
+  flex: 2;
+  text-align: center;
+}
+
+.footer a {
+  color: white;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+/* === Animations === */
+@keyframes slideDown {
+  from { transform: translateY(-20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* === Responsive Design === */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 1.5em;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  nav ul li a {
+    font-size: 1em;
+  }
+
+  main {
+    padding: 15px;
+    margin: 10px;
+  }
+
+  img, .img {
+    width: 80px;
+    height: 80px;
+  }
+
+  h2 {
+    font-size: 1.2em;
+  }
+}

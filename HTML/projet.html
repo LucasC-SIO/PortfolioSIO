@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8" />
+    <title>Portfolio</title>
+    <!-- Lien vers le fichier CSS -->
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+
+<body>
+    <!-- Entête de page -->
+    <header id="header">
+        <span class="highlight">BTS SIO SLAM</span>
+    </header>   
+
+    <h1>Portfolio</h1> 
+
+    <!-- Barre de navigation -->
+    <nav>
+        <ul>
+            <li><a href="../index.html">Page de garde</a></li>
+            <li><a href="formation.html">BTS et compétences</a></li>
+            <li><a href="projet.html">Projets réalisés</a></li>
+            <li><a href="stage.html">Stages</a></li>
+            <li><a href="veille.html">Veille technologique</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Section principale -->
+    <main>
+        <!-- Section Projets Professionnels -->
+        <section id="projet">
+            <h2>Projets Réalisés</h2>
+            <p>Voici un aperçu des projets professionnels réalisés dans le cadre de mes études pendant les 2 années de ma formation de BTS SIO.</p>
+        
+            <!-- projet de mon VPN sur-->
+            <article class="projet">
+                <h3>Projet : Création de VPN</h3>
+
+                <h4>Contexte</h4>
+                <p>Création d'une VM sous Windows Server 2019 via VirtualBox avec configuration réseau via Active Directory, GPO et un nom de domaine. Contrainte principale : La stabilité et la performance de la VM.</p>
+
+                <h4>Objectifs</h4>
+                <p>Déployer un VPN interne pour sécuriser les connexions à distance.</p>
+
+                <h4>Travail réalisé</h4>
+                <ul>
+                    <li>Installation de Windows Server 2019 via ISO</li>
+                    <li>Configuration du routage et accès distant</li>
+                    <li>Activation Direct Access et VPN</li>
+                    <li>Paramétrage des adresses IP fixes</li>
+                    <li>Ajustement des ressources de la VM (RAM, CPU)</li>
+                    <li>Recherche documentaire et tutoriels (<a href="https://www.youtube.com/watch?v=Qbo3jaWrGGc">Install vpn dans windows 2019</a>)</li>
+                </ul>
+
+                <h4>Outils et technologies utilisés</h4>
+                <ul>
+                    <li>VirtualBox</li>
+                    <li>Windows Server 2019</li>
+                    <li>Connexion Bureau à distance</li>
+                    <li>Direct Access</li>
+                    <li>VPN</li>
+                </ul>
+                <img src="../IMG/logo_vbox.jpg" alt="Virtual Box">
+                <img src="../IMG/logo_winsrv2019.webp" alt="Windows Server 2019">
+
+                <h4>Compétences mobilisées</h4>
+                <p>Administration système, configuration réseau, gestion de GPO, recherche et résolution de problèmes techniques.</p>
+
+                <h4>Résultats obtenus</h4>
+                <p>Le VPN a été fonctionnel pendant quelques minutes. L'accès à distance ne fonctionnait qu'uniquement sur une VM locale. On en a fait une documentation texte ci-dessous.</p>
+
+                <h4>Bilan personnel</h4>
+                <p>Difficultés rencontrées : plantages fréquents de la VM initiale. Solution : augmenter les ressources matérielles (RAM et CPU). J’ai appris à configurer un VPN, à comprendre les enjeux et à surmonter les contraintes techniques liées à l'accès à distance.</p>
+
+                <h4>Notre documentation pour notre projet</h4>
+                
+            </article>
+
+        </section>
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+        <div class="footer-left">
+            <p><a href="formation.html">Page Précédente</a></p>
+        </div>
+        <div class="footer-right">
+            <p><a href="stage.html">Page Suivante</a></p>
+        </div>
+    </footer>  
+</body>
+</html>
